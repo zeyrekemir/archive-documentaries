@@ -1,10 +1,8 @@
-# Classified Constant: Dokumentationen aus Akten und Archiven
+# Dokumentationen aus Akten und Archiven: Video aus Daten
 
 JavaScript- und Python-Projekt, das aus einem Drehbuch, Archivmaterial und Geodaten fertige Dokumentationen in 4K mit 50 Bildern pro Sekunde erzeugt.
 
-Eigenes Projekt von Mehmet Emir Zeyrek für den englischsprachigen YouTube-Kanal [Classified Constant](https://www.youtube.com/@CLASSIFIEDCONSTANT). Der Kanal ist seit Dezember 2026 online, bisher sind sieben Folgen erschienen. Dieses Repository zeigt das Projekt; der Quellcode ist nicht öffentlich.
-
-**Ergebnis ansehen:** [Folge 7 über Camp Century in Grönland](https://youtu.be/Aekgr-62pQA)
+Eigenes Projekt von Mehmet Emir Zeyrek für einen eigenen englischsprachigen YouTube-Kanal. Der Kanal ist seit Dezember 2026 online, bisher sind sieben Folgen erschienen. Dieses Repository zeigt das Projekt; der Quellcode ist nicht öffentlich.
 
 ![Animierte Karte mit Grönland, den USA und Moskau](bilder/karte.jpg)
 
