@@ -4,7 +4,7 @@ JavaScript and Python project that turns a script, archive material and geodata 
 
 Personal project by Mehmet Emir Zeyrek for his own English YouTube channel. The channel has been online since December 2026, with seven episodes so far. This repository presents the project; the source code is not public.
 
-![Animated map with Greenland, the USA and Moscow](bilder/karte.jpg)
+![Animated map with Greenland, the USA and Moscow](images/map.jpg)
 
 ## How it works
 
@@ -24,11 +24,9 @@ flowchart LR
 - **Only changes are rendered again:** after a correction the affected segments are regenerated and inserted into the finished video without loss of quality.
 - **Languages:** audio in English and Turkish, plus titles, descriptions and thumbnails in 22 languages.
 
-| Chapter card | Archive footage |
-|---|---|
-| ![Chapter card Iceworm](bilder/kapitel.jpg) | ![Vehicles on the ice, US Army film](bilder/archiv.jpg) |
+![Animated chapter card](images/chapter-card.jpg)
 
-Archive footage: US Army film, public domain. Map data: Natural Earth.
+Map data: Natural Earth.
 
 ## How the content is handled
 
